@@ -1,0 +1,16 @@
+.post_media {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+.comments_section {
+  width: 75%;
+}
+
+@media (max-width: 768px) {
+  .comments_section {
+    width: 100%;
+  }
+}

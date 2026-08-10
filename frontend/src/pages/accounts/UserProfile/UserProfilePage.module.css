@@ -1,0 +1,23 @@
+.profile_container {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.profile_section {
+  width: 300px;
+  position: sticky;
+  top: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  .profile_container {
+    flex-direction: column;
+  }
+
+  .profile_section {
+    width: 100%;
+    position: unset;
+    top: unset;
+  }
+}

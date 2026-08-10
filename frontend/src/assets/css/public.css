@@ -1,0 +1,87 @@
+:root {
+  --bg: #ffffff;
+  --bg-secondary: #f9f9f9;
+  --text-main: #2d3436;
+  --text-muted: #636e72;
+  --border: #dfe6e9;
+
+  --blue-soft: #74b9ff;
+  --blue-bg: #e3f2fd;
+  --green-soft: #55efc4;
+  --green-bg: #e8faf5;
+  --red-soft: #ff7675;
+  --red-bg: #fff5f5;
+
+  --primary: #d65db1;
+  --primary-hover: #b84d96;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  line-height: 1.6;
+  font-family: sans-serif;
+  color: var(--text-muted);
+  background-color: var(--bg-secondary);
+}
+
+a {
+  text-decoration: none;
+  cursor: pointer;
+  transition: 0.2s;
+  color: var(--primary);
+}
+
+a:hover {
+  color: var(--primary-hover);
+}
+
+.page-layout {
+  max-width: 1200px; 
+  margin: 0 auto;
+  padding: 0.3rem;
+  display: flex;
+  gap: 1rem;
+}
+
+.content-primary {
+  width: 100%;
+  height: fit-content;
+  padding: 0.5rem;
+  border: 1px solid var(--border);
+  background-color: var(--bg);
+}
+
+
+/* --------------------------------- */
+
+.w-ft { width: fit-content; }
+
+.h-ft { height: fit-content; }
+
+.form-control,
+.form-select,
+.form-check-input,
+.form-control:focus,
+.form-select:focus,
+.form-check-input:focus,
+.btn,
+.btn:focus,
+.btn:active,
+.btn:focus-visible {
+  border-radius: 0.3rem;
+  box-shadow: none !important;
+}
+
+/* --------------------------------- */
+
+
+@media (max-width: 768px) {
+  .page-layout {
+    flex-direction: column;
+  }
+}

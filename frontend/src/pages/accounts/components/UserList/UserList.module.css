@@ -1,0 +1,13 @@
+.users_grid {
+  width: 100%;
+  height: fit-content;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.1rem;
+}
+
+@media (max-width: 768px) {
+  .users_grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

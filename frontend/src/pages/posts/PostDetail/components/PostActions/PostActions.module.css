@@ -1,0 +1,21 @@
+.action_btn {
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+  border: none;
+  cursor: pointer;
+  outline: none; 
+  background: none;
+}
+
+.action_btn svg {
+  display: block;
+}
+
+
+@media (max-width: 768px) {
+  .action_btn svg {
+    width: 22px;
+    height: 22px;
+  }
+}

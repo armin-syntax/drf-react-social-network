@@ -1,0 +1,12 @@
+.profile_meta {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.profile_image {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+}
